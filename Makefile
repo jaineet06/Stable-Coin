@@ -1,0 +1,1 @@
+install :; forge install cyfrin/foundry-devops && forge install smartcontractkit/chainlink-brownie-contracts && forge install foundry-rs/forge-std && forge install openzeppelin/openzeppelin-contracts
