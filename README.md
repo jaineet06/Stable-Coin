@@ -169,12 +169,7 @@ forge coverage
 ---
 ## ⚠️ Disclaimer
 
-This project is provided **for educational and research purposes only**.
-
-- The smart contracts have **not been audited**
-- The code is **not production-ready**
-- Do **not** deploy or use with real funds
-- The authors assume **no responsibility** for any loss or damage
+This project is provided **for educational and research purposes only**, the author assume **no responsibility** for any loss or damage
 
 Use at your **own risk**.
 
